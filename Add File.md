@@ -1,0 +1,6 @@
+FilesChecker provides multiple ways to add files.
+
+Add files using the following methods:
+1. Toolbar -> Add File…
+2. Menu Bar -> Task -> Add File…
+3. Import task list (see: [Task List](Task%20List))
