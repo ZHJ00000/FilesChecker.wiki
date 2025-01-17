@@ -113,7 +113,7 @@ The following is a comparison table of all functions in this software language p
 |s77()|"Re-Sele<u>c</u>t File" menu item.|Re-Sele&ct File|
 |s78()|"<u>E</u>dit Checksum" menu item.|&Edit Checksum|
 |s79()|"Copy <u>F</u>ile Address" menu item.|Copy &File Address|
-|s80()|"Copy <u>C</u>hecksum" menu item.|Copy C&hecksum|
+|s80()|"Copy C<u>h</u>ecksum" menu item.|Copy C&hecksum|
 |s81()|Error dialog box title.|Error|
 |s82()|Status bar content.|Calculating Checksum…|
 |s83()|Status bar content.|Checking|
