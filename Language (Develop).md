@@ -108,7 +108,7 @@ The following is a comparison table of all functions in this software language p
 |s72()|Information in 'Checksum Calculation'.|Size: |
 |s73()|Data size unit.|bytes|
 |s74()|Reserved.|Time: |
-|s75(err)|Dialogue box content.|"'The error(s) occurred, the following is the error message: \n' + err|
+|s75(err)|Dialogue box content.|'The error(s) occurred, the following is the error message: \n' + err|
 |s76()|"<u>S</u>how Details" menu item.|&Show Details|
 |s77()|"Re-Sele<u>c</u>t File" menu item.|Re-Sele&ct File|
 |s78()|"<u>E</u>dit Checksum" menu item.|&Edit Checksum|
@@ -124,7 +124,7 @@ The following is a comparison table of all functions in this software language p
 |s88()|Edit checksum dialog box title.|Edit Checksum|
 |s89()|Status bar content.|Has been copied to the clipboard.|
 |s90()|Text description.|Run Command: |
-|s91()|Dialogue box content.|"The setting item "Automatically Save Check Results" is invalid.|
+|s91()|Dialogue box content.|The setting item "Automatically Save Check Results" is invalid.|
 |s92()|Details dialog box title.|Details|
 |s93()|Information in 'Details'.|File: |
 |s94()|Information in 'Details'.|Checksum: |
@@ -138,7 +138,7 @@ The following is a comparison table of all functions in this software language p
 |s102()|Menu item description.|Export the Check result to a file.|
 |s103()|Menu item description.|Change the settings of the software.|
 |s104()|Menu item description.|Exit this software.|
-|s105()|Menu item description.|"Display software information, version number, and copyright.|
+|s105()|Menu item description.|Display software information, version number, and copyright.|
 |s106()|StaticBoxSizer: Task List|Task List|
 |s107()|Text description.|Use encoding when saving task list:|
 |s108()|StaticBoxSizer: Check Result|Check Result|
