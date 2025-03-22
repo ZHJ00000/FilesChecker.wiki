@@ -1,6 +1,6 @@
 Welcome to the FilesChecker wiki!
 
-[简体中文](wiki/简体中文/首页)
+[简体中文](wiki/首页)
 
 * [Add File](wiki/Add%20File)
 * [Add Checksum](wiki/Add%20Checksum)
