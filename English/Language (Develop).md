@@ -1,14 +1,14 @@
-The language pack of the file validator is based on Python modules, where each function corresponds to each displayed text.
+The language pack of FilesChecker is based on Python modules, where each function corresponds to each displayed text.
 
 Partial code of English language pack: 
 ```
 # coding=utf-8
-# Copyright ©2024 ZHJ. All Rights Reserved.
-# Beta 5
-FOR = ['FilesChecker Beta', 3.0, 'Windows']
-LANGUAGE = ['English_United_States', 'English (United States)']
+# Copyright ©2025 ZHJ. All Rights Reserved.
+
+FOR = ['FilesChecker', 3.0, 'Windows']
+LANGUAGE = [['English_United States'], 'English (Generic)']
 def s1():
-    return 'FilesChecker Beta'
+    return 'FilesChecker'
 def s2():
     return 'Start Chec&k'
 def s3():
@@ -28,8 +28,8 @@ def s9():
 def s10():
     return 'E&xit'
 ```
-The 0th element of the `FOR` list is the software name, fixed as `FilesChecker Beta`; The first element is the version number; The second element is the applicable operating system.
-The 0th element of the `LANGUAGE` list is the language code, which can be obtained in Python using `locale.getlocale()[0]`, and spaces and parentheses should be replaced with `_`; The first element is the friendly name of the language, which will be displayed in the software's language list.
+The 0th element of the `FOR` list is the software name, fixed as `FilesChecker`; The first element is the version number; The second element is the applicable operating system.
+The 0th element of the `LANGUAGE` list is the language code, which can be obtained in Python using `locale.getlocale()[0]`; The first element is the friendly name of the language, which will be displayed in the software's language list.
 
 The following is a comparison table of all functions in this software language pack:
 |Function Name|Description|Reference Value|
@@ -149,3 +149,16 @@ The following is a comparison table of all functions in this software language p
 |s113()|"<u>P</u>ause" botton.|&Pause|
 |s114()|"<u>C</u>ontinue" botton.|&Continue|
 |s115()|Dialogue box content.|Are you sure you want to cancel?|
+|s116()|"Software <u>U</u>pdate…" menu item.|Software &Update…|
+|s117()|"Title of the "Software Update" dialog box.|Software Update|
+|s118()|Text description.|Current Version：3.0|
+|s119(version)|Text description.|Lastest Version：?.?.?|
+|s120()|Text description.|Checking for updates…|
+|s121()|Text description.|Download progress: |
+|s122()|Dialog button: <u>C</u>heck|&Check|
+|s123()|Text description.|Connecting…|
+|s124()|Dialog button: <u>U</u>pdate|&Update|
+|s125()|Text description.|Patch package size: |
+|s126()|Text description.|Full package size: |
+|s127()|Text description.|Unable to obtain updates, please try again later.|
+|s128()|Text description.|remaining|
