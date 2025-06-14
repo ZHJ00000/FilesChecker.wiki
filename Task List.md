@@ -4,7 +4,7 @@ Use the menu bar -> Open Task List… to load the task list from a file.
 
 Save the task list to a file through the menu bar ->Export Task List (S).
 <br/><br/><br/>
-Syntax description of task list file:
+Syntax description of the task list file for Mode 1:
 
 Example file:
 ```
@@ -41,3 +41,6 @@ If the next object has a different type than the previous object, the object typ
 If you need to change the file encoding used to save the task list, go to the menu bar -> Setting -> File Encoding, or press`<Ctrl+Alt+S>`to open Settings and select the "File Encoding" tab to change the file encoding used to save the task list.
 
 ![](https://s3.bmp.ovh/imgs/2025/01/17/82ef61c5d5e85eed.png)
+
+In Mode 2 (v3.1 and subsequent versions), you can directly read md5, sha, and other record files and corresponding hash value files.
+![](https://s3.bmp.ovh/imgs/2025/06/14/74c40bcbb14b3e08.png)

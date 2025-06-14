@@ -5,7 +5,7 @@ Partial code of English language pack:
 # coding=utf-8
 # Copyright ©2025 ZHJ. All Rights Reserved.
 
-FOR = ['FilesChecker', 3.0, 'Windows']
+FOR = ['FilesChecker', (3, 1), 'Windows']
 LANGUAGE = [['English_United States'], 'English (Generic)']
 def s1():
     return 'FilesChecker'
@@ -34,7 +34,7 @@ The 0th element of the `LANGUAGE` list is the language code, which can be obtain
 The following is a comparison table of all functions in this software language pack:
 |Function Name|Description|Reference Value|
 |:-:|:-:|:-:|
-|s1()|Software name.|FilesChecker Beta|
+|s1()|Software name.|FilesChecker|
 |s2()|"Start Chec<u>k</u>" menu item.|Start Chec&k|
 |s3()|"Add <u>F</u>ile…" menu item.|Add &File…|
 |s4()|"Add C<u>h</u>ecksum…" menu item.|Add C&hecksum…|
@@ -50,14 +50,14 @@ The following is a comparison table of all functions in this software language p
 |s14()|"Add <u>F</u>ile…" botton.|Add &File…|
 |s15()|"Add C<u>h</u>ecksum…" botton.|Add C&hecksum…|
 |s16()|"Start Chec<u>k</u>" botton.|Start Chec&k|
-|s17()|"Column title "No".|No|
-|s18()|"Column title "Group No".|Group No|
-|s19()|"Column title "File".|File|
-|s20()|"Column title "Checksum".|Checksum|
+|s17()|Column title "No".|No|
+|s18()|Column title "Group No".|Group No|
+|s19()|Column title "File".|File|
+|s20()|Column title "Checksum".|Checksum|
 |s21()|"Language list option "Auto".|Auto|
-|s22()|Add file dialog box wildcard.|Add File|
-|s23()|Add file dialog box title.|All files (*.*)|*.*|
-|s24()|"Title of the "Setting" dialog box.|Setting|
+|s22()|Add file dialog box title.|Add File|
+|s23()|Add file dialog box wildcard.|All files (*.*)|*.*|
+|s24()|Title of the "Setting" dialog box.|Setting|
 |s25()|Operation After Completion|Operation After Completion|
 |s26()|Options for "Operation After Completion": None|None|
 |s27()|Options for "Operation After Completion": Shutdown|Shutdown|
@@ -78,7 +78,7 @@ The following is a comparison table of all functions in this software language p
 |s42()|"Title of the "Add Checksum" dialog box.|Add Checksum|
 |s43()|Reserved.|N/A|
 |s44()|Title of the "About" dialog box.|About|
-|s45()|Software version information.|FilesChecker v3.0 Beta5|
+|s45()|Software version information.|FilesChecker v3.1|
 |s46()|Dialogue box content.|The language pack is not installed.|
 |"s47(pyver, wxver)|Python and wxPython version information.|'Python version: ' + pyver + '    wxPython version: ' + wxver|
 |s48()|Open task list dialog box wildcard.|'Text Document (*.txt)|*.txt|All files (*.*)|*.*'|
@@ -162,3 +162,24 @@ The following is a comparison table of all functions in this software language p
 |s126()|Text description.|Full package size: |
 |s127()|Text description.|Unable to obtain updates, please try again later.|
 |s128()|Text description.|remaining|
+|s129()|"Work <u>D</u>irectory…" menu item.|Work &Directory…|
+|s130()|Check modes.|['Mode 1', 'Mode 2']|
+|s131()|"Add <u>I</u>tem…" menu item.|&Add Item…|
+|s132()|Menu item description.|Add a item.|
+|s133()|"Add <u>I</u>tem…" botton.|&Add Item…|
+|s134()|Column title "Expected Checksum".|Expected Checksum|
+|s135()|Column title "Results".|Results|
+|s136()|Set work directory dialog box title.|Set Work Directory|
+|s137()|Dialogue box content.|Switching modes will clear the list. Do you want to continue?|
+|s138()|Information in 'Details'.|Expected Checksum: |
+|s139()|Status bar content.|Software updates are available.
+|s140()|Title of the "Add Item" dialog box.|Add Item|
+|s141()|Text description.|File: |
+|s142()|Text description.|Expected Checksum: |
+|s143()|Text description.|Invalid File|
+|s144()|Text description.|Select the file again and try again.|
+|s145()|Text description.|Paste or load task list from file.|
+|s146()|"Load <u>F</u>ile" botton.|Load &File…|
+|s147()|Open task list dialog box wildcard.|All Supported Files (*.md5; *.sha; *.sha1; *.sha256; *.txt)|*.md5; *.sha; *.sha1; *.sha256; *.txt|Text Document (*.txt)|*.txt|All files (*.*)|*.*|
+|s148()||When Starting the Software|
+|s149()|Text description.|Default check mode: |

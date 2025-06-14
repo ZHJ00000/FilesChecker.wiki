@@ -2,6 +2,7 @@ Welcome to the FilesChecker wiki!
 
 [简体中文](wiki/首页)
 
+* [Mode 1 and Mode 2](wiki/Mode%201%20and%20Mode%202)
 * [Add File](wiki/Add%20File)
 * [Add Checksum](wiki/Add%20Checksum)
 * [Task List](wiki/Task%20List)
