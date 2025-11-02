@@ -10,3 +10,4 @@ Welcome to the FilesChecker wiki!
 * [Operation After Completion](wiki/Operation%20After%20Completion)
 * [Language](wiki/Language)
 * [Language (Develop)](wiki/Language%20(Develop))
+* [End of support for Windows 8.1](End%20of%20support%20for%20Windows%208.1)
