@@ -35,3 +35,5 @@ def menuitem_additem_help():
 Reference file `./Languages/Lang-en_GB.py` to complete the translation. You can use the `platform` module to display different texts on different operating systems. 
 
 Starting from v4.0, all language packs need to be signed by ZHJ. When you submit your language pack, ZHJ will check for obvious translation errors and confirm that it does not contain malicious code. Then ZHJ will sign your language pack and release it in the next version.
+
+You can add `/DEBUG:DisableLangSign` in the startup parameters to disable language pack signing, but this parameter is not available in the official binary version.
