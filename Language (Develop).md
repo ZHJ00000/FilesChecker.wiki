@@ -33,3 +33,5 @@ def menuitem_additem_help():
 `LANGUAGE[0]` is the language ID defined by ZHJ; `LANGUAGE[1]` is the language code, which can be obtained in Python using `locale.getlocale()[0]`; `LANGUAGE[2]` is the friendly name of the language, which will be displayed in the software's language list. 
 
 Reference file `./Languages/Lang-en_GB.py` to complete the translation. You can use the `platform` module to display different texts on different operating systems. 
+
+Starting from v4.0, all language packs need to be signed by ZHJ. When you submit your language pack, ZHJ will check for obvious translation errors and confirm that it does not contain malicious code. Then ZHJ will sign your language pack and release it in the next version.
