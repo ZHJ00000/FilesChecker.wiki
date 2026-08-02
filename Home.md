@@ -2,6 +2,7 @@ Welcome to the FilesChecker wiki!
 
 [简体中文](wiki/首页)
 
+* [Upgrade From v3.x to v4.x](Upgrade%20From%20v3.x%20to%20v4.x)
 * [Mode 1 and Mode 2](wiki/Mode%201%20and%20Mode%202)
 * [Add File](wiki/Add%20File)
 * [Add Checksum](wiki/Add%20Checksum)

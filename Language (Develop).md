@@ -2,33 +2,34 @@ The language pack of FilesChecker is based on Python modules, where each functio
 
 Partial code of English language pack: 
 ```
-# coding=utf-8
-# Copyright ©2025 ZHJ.
+import platform
 
-FOR = ['FilesChecker', (3, 1, 3), 'Windows']
-LANGUAGE = [['English_United States'], 'English (Generic)', 'en_gb']
-def s1():
+FOR = ['FilesChecker', (4, 0)]
+LANGUAGE = ['en_gb', ['English_United States'], 'English (Universal)']
+AUTHOR = 'ZHJ'
+
+def title():
     return 'FilesChecker'
-def s2():
-    return 'Start Chec&k'
-def s3():
-    return 'Add &File...'
-def s4():
+def macoslocale():
+    return 278  # wx.LANGUAGE_ENGLISH_US
+def menuitem_startcheck():
+    return 'Start Chec&k...'
+def menuitem_startcheck_help():
+    return 'Calculate the checksum and verify it. '
+def menuitem_addfile():
+    return 'Add &Files...'
+def menuitem_addfile_help():
+    return 'Add one or more files. '
+def menuitem_addchecksum():
     return 'Add C&hecksum...'
-def s5():
-    return '&Open Task List...'
-def s6():
-    return '&Save Task List...'
-def s7():
-    return '&Export Check Result...'
-def s8():
-    return '&Clear List'
-def s9():
-    return '&Setting...'
-def s10():
-    return 'E&xit'
+def menuitem_addchecksum_help():
+    return 'Add Checksum. '
+def menuitem_additem():
+    return '&Add Item...'
+def menuitem_additem_help():
+    return 'Add a item. '
 ```
 `FOR[0]` is the software name, fixed as `FilesChecker`; `FOR[1]` is the version number; `FOR[2]`is the applicable operating system.
-`LANGUAGE[0]` is the language code, which can be obtained in Python using `locale.getlocale()[0]`; `LANGUAGE[1]` is the friendly name of the language, which will be displayed in the software's language list; `LANGUAGE[2]` is the language ID defined by ZHJ.
+`LANGUAGE[0]` is the language ID defined by ZHJ; `LANGUAGE[1]` is the language code, which can be obtained in Python using `locale.getlocale()[0]`; `LANGUAGE[2]` is the friendly name of the language, which will be displayed in the software's language list. 
 
-Reference file `language_English.py` to complete the translation.
+Reference file `./Languages/Lang-en_GB.py` to complete the translation. You can use the `platform` module to display different texts on different operating systems. 

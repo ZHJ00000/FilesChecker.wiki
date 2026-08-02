@@ -8,7 +8,7 @@ Syntax description of the task list file for Mode 1:
 
 Example file:
 ```
-# coding=UTF-8
+<code: UTF_8>
 SHA-256
 <file>
 H:\zh-cn_windows_10_business_editions_version_22h2_updated_dec_2024_x64_dvd_adaf6ffc.iso
@@ -28,7 +28,7 @@ H:\zh-cn_windows_11_consumer_editions_version_24h2_updated_dec_2024_x64_dvd_b146
 d3bd927fc85ec5a4606cf5b8af17cc1a0fe849ccc68b84e067abeed4990ca1b3
 
 ```
-The first line declares the file encoding. When there is a file encoding declaration, the file validator will attempt to read the file using that encoding; If there is no file encoding declaration or file decoding failure, a dialog box will open to select the encoding.
+The first line declares the file encoding (In v3.x, the file encoding declaration format is ` # coding=UTF-8 `). When there is a file encoding declaration, the file validator will attempt to read the file using that encoding; If there is a BOM in the text document (such as the `00 00 FE FF` in UTF_32_BE), the software will prioritize reading it; If there is no file encoding declaration or file decoding failure, a dialog box will open to select the encoding.
 
 ![](https://s3.bmp.ovh/imgs/2025/01/17/b52599e3b1886294.png)
 
